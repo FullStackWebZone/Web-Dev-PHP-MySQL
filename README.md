@@ -1,0 +1,14 @@
+# TuteDude - Web Development with PHP & MySQL
+
+Repository containing all 6 assignments completed during the TuteDude Web Development with PHP/MySQL course.
+
+## Assignments Index
+
+| Assignment | Topic | Folder | Live Demo |
+| :--- | :--- | :--- | :--- |
+| **Assignment 01** | Semantic HTML Webpage | [View Code](./Assignment-01) | [Live Link](https://fullstackwebzone.github.io/Web-Dev-PHP-MySQL/Assignment-01/assignment_1) |
+| **Assignment 02** | *Upcoming* | - | - |
+| **Assignment 03** | *Upcoming* | - | - |
+| **Assignment 04** | *Upcoming* | - | - |
+| **Assignment 05** | *Upcoming* | - | - |
+| **Assignment 06** | *Upcoming* | - | - |
