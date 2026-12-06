@@ -8,7 +8,7 @@ Repository containing all 6 assignments completed during the TuteDude Web Develo
 | :--- | :--- | :--- | :--- |
 | **Assignment 01** | Semantic HTML Webpage | [View Code](./Assignment-01) | [Live Link](https://fullstackwebzone.github.io/Web-Dev-PHP-MySQL/Assignment-01/assignment_1) |
 | **Assignment 02** | CSS Clip-Path Landing Page | [View Code](./Assignment-02) | [Live Link](https://fullstackwebzone.github.io/Web-Dev-PHP-MySQL/Assignment-02/index) |
-| **Assignment 03** | *Upcoming* | - | - |
+| **Assignment 03** | DOM Implementation (JS) | [View Code](./Assignment-03) | [Live Link](https://fullstackwebzone.github.io/Web-Dev-PHP-MySQL/Assignment-03/index) |
 | **Assignment 04** | *Upcoming* | - | - |
 | **Assignment 05** | *Upcoming* | - | - |
 | **Assignment 06** | *Upcoming* | - | - |

@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.top {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 15px;
+}
+
+.top h2 {
+    margin: 0;
+    font-weight: normal;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.box {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    border: 1px solid lightgray;
+    line-height: 100px;
+    margin: 0 20px;
+    cursor: pointer;
+}
+
+.input-area {
+    text-align: center;
+    margin-top: 120px;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+    border: 1px solid gray;
+}
+
+button {
+    padding: 8px 20px;
+    background-color: lightgray;
+    border: 1px solid gray;
+    cursor: pointer;
+}
