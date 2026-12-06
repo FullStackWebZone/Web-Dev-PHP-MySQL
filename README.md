@@ -1,6 +1,6 @@
 # TuteDude - Web Development with PHP & MySQL
 
-Repository containing all 6 assignments completed during the TuteDude Web Development with PHP/MySQL course.
+Repository containing all 6 assignments completed during the TuteDude Web Development with PHP/MySQL course. 
 
 ## Assignments Index
 
