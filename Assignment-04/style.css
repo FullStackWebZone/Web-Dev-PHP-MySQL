@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main-box {
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+
+.pass-row {
+    display: flex;
+}
+
+.pass-row input {
+    width: 78%;
+}
+
+.pass-row button {
+    width: 22%;
+    background-color: lightgray;
+    border: 1px solid gray;
+    border-left: none;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #333333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.submit-btn:hover {
+    background-color: black;
+}
+
+#msgBox {
+    display: none;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    border-radius: 4px;
+}
+
+.error-box {
+    background-color: #ffdddd;
+    color: darkred;
+    border: 1px solid red;
+}
+
+.success-box {
+    background-color: #ddffdd;
+    color: darkgreen;
+    border: 1px solid green;
+}
