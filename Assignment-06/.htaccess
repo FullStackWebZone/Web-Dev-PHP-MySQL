@@ -1,0 +1,14 @@
+# Apache config (XAMPP has mod_rewrite on by default)
+RewriteEngine On
+
+# let PHP see the Authorization header (needed by the API)
+RewriteCond %{HTTP:Authorization} ^(.*)
+RewriteRule .* - [e=HTTP_AUTHORIZATION:%1]
+
+# SEO friendly URLs:  /product/3/cotton-t-shirt  ->  product.php?id=3
+RewriteRule ^product/([0-9]+)(/.*)?$ product.php?id=$1 [L,QSA]
+RewriteRule ^category/([0-9]+)(/.*)?$ search.php?category=$1 [L,QSA]
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+# do not list folders
+Options -Indexes

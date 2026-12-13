@@ -1,0 +1,9 @@
+# never run scripts from the uploads folder (images only)
+<FilesMatch "\.(php|phtml|php5)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Deny from all
+  </IfModule>
+</FilesMatch>
