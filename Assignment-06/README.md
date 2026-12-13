@@ -8,6 +8,7 @@ Final project for *Web Dev with PHP/MySQL* (Tutedude).
 3. Open phpMyAdmin -> *Import* -> choose `database.sql` (it creates the `bazaarly` database).
 4. If your folder name or MySQL password is different, edit `db.php` (`BASE_URL`, `$db_pass`).
 5. Open http://localhost/bazaarly/
+6. Live URL: https://bazaarly-store.infinityfree.io/index.php
 
 Make sure the `uploads/` folder is writable.
 
